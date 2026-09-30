@@ -13,9 +13,9 @@ Aplikasi profile sederhana dibuat pakai Kotlin Multiplatform + Compose Multiplat
 
 ## Composable Functions yang dibuat
 
-- `ProfileHeader` — menampilkan avatar dan nama
-- `InfoItem` — menampilkan satu baris info (icon, label, value), dipakai ulang untuk Email/Phone/Location
-- `ProfileCard` — membungkus semuanya dalam satu Card
+- `ProfileHeader` menampilkan avatar dan nama
+- `InfoItem` menampilkan satu baris info (icon, label, value), dipakai ulang untuk Email/Phone/Location
+- `ProfileCard` membungkus semuanya dalam satu Card
 
 ## Bagian yang bisa diedit
 
@@ -37,10 +37,10 @@ Warna lingkaran avatar bisa diganti di `ProfileHeader` (baris `Color(0xFF6650A4)
 dan emoji di tiap `InfoItem` juga bebas diganti.
 
 ## Screenshot
+<img width="588" height="441" alt="SS_Desktop" src="https://github.com/user-attachments/assets/ab499f1d-3dce-455d-be4c-656391457365" />
 
-![Screenshot My Profile App](screenshot.png)
+<img width="1080" height="2400" alt="SS_Android" src="https://github.com/user-attachments/assets/b2c507eb-c8b3-49b0-94c4-3f02b99780fa" />
 
-*(ganti/tambahkan file `screenshot.png` di root folder ini setelah run di emulator)*
 
 ## Cara menjalankan
 
